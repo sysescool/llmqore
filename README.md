@@ -254,7 +254,7 @@ are not verified on every commit. The Qt Quick example is Qt 6 only.
 - [Quick Start](docs/quick-start.md) — a complete program, from CMake to QML
 - [LLM clients](docs/llm-clients.md) — conversations, models, tools, headers, escape hatches
 - [Threading](docs/threading.md) — the thread contract, in full
-- [Integration](docs/integration.md) — FetchContent, installed builds, CMake options
+- [Integration](docs/integration.md) — Conan 2, vcpkg, FetchContent, installed builds, CMake options
 - [MCP Bridge](docs/mcp-bridge.md) — aggregate MCP servers behind one endpoint
 - [MCP coverage](docs/mcp/mcp_protocol_coverage.md) — spec conformance matrix
 - [ACP host](docs/acp/architecture.md) — drive external agents ([as-built notes](docs/acp/implementation-notes.md))
